@@ -1,6 +1,5 @@
 options:
   parameters:
-    author: Tenet
     catch_exceptions: 'True'
     category: '[GRC Hier Blocks]'
     cmake_opt: ''
